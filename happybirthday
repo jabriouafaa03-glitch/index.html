@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Bday 🎂 hbibiiii</title>
+  <style>
+    :root {
+      --indigo: #1E1B4B;
+      --indigo-soft: #2E2656;
+      --blush: #FFF1F5;
+      --rose: #E11D48;
+      --pink: #F472B6;
+      --gold: #FBBF24;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Georgia, serif;
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #37306B 0%, var(--indigo) 74%);
+      color: #FFF8FA;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      overflow: hidden;
+    }
+    .card {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 440px;
+      background: rgba(255, 241, 245, 0.12);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(251, 191, 36, 0.72);
+      border-radius: 26px;
+      padding: 26px 22px;
+      text-align: center;
+      box-shadow: 0 20px 45px rgba(10, 8, 28, 0.45);
+    }
+    .tag {
+      color: var(--gold);
+      font-family: sans-serif;
+      font-size: 12px;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin-top: 6px;
+      font-size: 26px;
+      color: #FFF8FA;
+    }
+    .hint {
+      margin-top: 6px;
+      font-family: sans-serif;
+      font-size: 13px;
+      color: #FFE4E6;
+      opacity: 0.92;
+    }
+    .bouquet-btn {
+      margin: 18px auto 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+      border-radius: 24px;
+      transition: transform 0.2s ease, filter 0.2s ease;
+      animation: gentleBreathe 3s ease-in-out infinite;
+    }
+    .bouquet-btn:hover {
+      transform: scale(1.05);
+      filter: drop-shadow(0 0 18px rgba(244, 114, 182, 0.55));
+    }
+    .bouquet-btn.burst {
+      animation: bouquetPop 0.45s cubic-bezier(0.22, 1.4, 0.36, 1);
+    }
+    @keyframes gentleBreathe {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes bouquetPop {
+      0% { transform: scale(0.92); }
+      55% { transform: scale(1.09); }
+      100% { transform: scale(1); }
+    }
+    .legend {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 6px;
+      font-family: sans-serif;
+      font-size: 12px;
+      color: #FDE047;
+    }
+    .pop-box {
+      display: none;
+      margin-top: 16px;
+      padding: 16px 18px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, var(--rose) 0%, var(--pink) 100%);
+      color: #FFF8FA;
+      font-family: sans-serif;
+      font-weight: bold;
+      font-size: 19px;
+      box-shadow: 0 12px 28px rgba(225, 29, 72, 0.45);
+      border: 1px solid rgba(251, 191, 36, 0.75);
+    }
+    .pop-box.show {
+      display: block;
+      animation: popIn 0.42s cubic-bezier(0.22, 1.35, 0.36, 1) forwards;
+    }
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale(0.55) translateY(16px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .petal {
+      position: fixed;
+      top: -32px;
+      pointer-events: none;
+      z-index: 1;
+      font-size: 22px;
+      animation: fall linear forwards;
+    }
+    @keyframes fall {
+      to {
+        transform: translateY(112vh) rotate(340deg);
+        opacity: 0.15;
+      }
+    }
+    .again-btn {
+      margin-top: 14px;
+      background: var(--gold);
+      color: var(--indigo);
+      border: none;
+      border-radius: 12px;
+      padding: 9px 16px;
+      font-family: sans-serif;
+      font-weight: bold;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="tag">Special Bouquet</div>
+    <h1>Touch Your Flowers</h1>
+    <p class="hint">Tap the bouquet of lilies, tulips &amp; jouri to pop your birthday surprise</p>
+
+    <button class="bouquet-btn" id="bouquet-btn" onclick="openWish()" aria-label="Tap bouquet">
+      <!-- Custom Bouquet SVG: Lilies (Lylys), Tulips & Jouri -->
+      <svg width="240" height="255" viewBox="0 0 240 255" xmlns="http://www.w3.org/2000/svg">
+        <!-- Ribbon & Bouquet Wrap -->
+        <polygon points="88,148 152,148 134,234 106,234" fill="#FFF1F5" opacity="0.92"/>
+        <polygon points="88,148 152,148 120,186" fill="#F472B6" opacity="0.35"/>
+        <path d="M98,162 Q120,174 142,162" fill="none" stroke="#FBBF24" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="120" cy="166" r="6" fill="#E11D48"/>
+        <path d="M120,166 L104,180 M120,166 L136,180" stroke="#E11D48" stroke-width="3.5" stroke-linecap="round"/>
+
+        <!-- Green Leaves & Stems -->
+        <path d="M120,152 L82,95 M120,152 L158,95 M120,152 L120,78 M120,152 L66,124 M120,152 L174,124" stroke="#34D399" stroke-width="4" stroke-linecap="round"/>
+        <ellipse cx="72" cy="134" rx="18" ry="8" transform="rotate(-28 72 134)" fill="#22C55E"/>
+        <ellipse cx="168" cy="134" rx="18" ry="8" transform="rotate(28 168 134)" fill="#22C55E"/>
+        <ellipse cx="94" cy="126" rx="16" ry="7" transform="rotate(-15 94 126)" fill="#4ADE80"/>
+        <ellipse cx="146" cy="126" rx="16" ry="7" transform="rotate(15 146 126)" fill="#4ADE80"/>
+
+        <!-- Lily (Lylys) — Left & Center-Top -->
+        <g transform="translate(76, 84)">
+          <ellipse cx="0" cy="-18" rx="8" ry="18" fill="#FFF8FA" stroke="#F472B6" stroke-width="1.5"/>
+          <ellipse cx="17" cy="-6" rx="8" ry="18" transform="rotate(68 0 0)" fill="#FFF8FA" stroke="#F472B6" stroke-width="1.5"/>
+          <ellipse cx="11" cy="16" rx="8" ry="18" transform="rotate(142 0 0)" fill="#FFF8FA" stroke="#F472B6" stroke-width="1.5"/>
+          <ellipse cx="-11" cy="16" rx="8" ry="18" transform="rotate(-142 0 0)" fill="#FFF8FA" stroke="#F472B6" stroke-width="1.5"/>
+          <ellipse cx="-17" cy="-6" rx="8" ry="18" transform="rotate(-68 0 0)" fill="#FFF8FA" stroke="#F472B6" stroke-width="1.5"/>
+          <circle cx="0" cy="0" r="5" fill="#FBBF24"/>
+          <circle cx="0" cy="-8" r="1.8" fill="#E11D48"/>
+          <circle cx="8" cy="-2" r="1.8" fill="#E11D48"/>
+          <circle cx="-8" cy="-2" r="1.8" fill="#E11D48"/>
+        </g>
+
+        <!-- Second Lily (Lylys) — Upper Right -->
+        <g transform="translate(158, 78) scale(0.88)">
+          <ellipse cx="0" cy="-18" rx="8" ry="18" fill="#FFF1F5" stroke="#F472B6" stroke-width="1.5"/>
+          <ellipse cx="17" cy="-6" rx="8" ry="18" transform="rotate(68 0 0)" fill="#FFF1F5" stroke="#F472B6" stroke-width="1.5"/>
+          <ellipse cx="11" cy="16" rx="8" ry="18" transform="rotate(142 0 0)" fill="#FFF1F5" stroke="#F472B6" stroke-width="1.5"/>
+          <ellipse cx="-11" cy="16" rx="8" ry="18" transform="rotate(-142 0 0)" fill="#FFF1F5" stroke="#F472B6" stroke-width="1.5"/>
+          <ellipse cx="-17" cy="-6" rx="8" ry="18" transform="rotate(-68 0 0)" fill="#FFF1F5" stroke="#F472B6" stroke-width="1.5"/>
+          <circle cx="0" cy="0" r="5" fill="#FBBF24"/>
+        </g>
+
+        <!-- Tulips — Pink & Gold/Coral -->
+        <g transform="translate(120, 56)">
+          <path d="M-14,-10 Q-16,12 0,14 Q16,12 14,-10 L7,-2 L0,-13 L-7,-2 Z" fill="#F472B6"/>
+        </g>
+        <g transform="translate(56, 114) rotate(-18)">
+          <path d="M-12,-8 Q-14,10 0,12 Q14,10 12,-8 L6,-2 L0,-11 L-6,-2 Z" fill="#FB7185"/>
+        </g>
+        <g transform="translate(182, 110) rotate(18)">
+          <path d="M-12,-8 Q-14,10 0,12 Q14,10 12,-8 L6,-2 L0,-11 L-6,-2 Z" fill="#FBBF24"/>
+        </g>
+
+        <!-- Jouri Roses — Deep Rose & Blush Layers -->
+        <g transform="translate(118, 108)">
+          <circle cx="0" cy="0" r="20" fill="#E11D48"/>
+          <circle cx="-5" cy="-3" r="14" fill="#F43F5E"/>
+          <path d="M-12,2 Q0,14 12,2 Q6,-10 -6,-8" fill="none" stroke="#FFE4E6" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M-7,1 Q0,8 7,1" fill="none" stroke="#FBBF24" stroke-width="2" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(152, 120) scale(0.84)">
+          <circle cx="0" cy="0" r="19" fill="#BE123C"/>
+          <circle cx="-4" cy="-2" r="13" fill="#E11D48"/>
+          <path d="M-10,2 Q0,12 10,2" fill="none" stroke="#FFF1F5" stroke-width="2" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(88, 124) scale(0.8)">
+          <circle cx="0" cy="0" r="18" fill="#E11D48"/>
+          <circle cx="-3" cy="-2" r="12" fill="#FB7185"/>
+          <path d="M-9,2 Q0,11 9,2" fill="none" stroke="#FFF1F5" stroke-width="2" stroke-linecap="round"/>
+        </g>
+
+        <!-- Tiny Sparkles -->
+        <circle cx="44" cy="64" r="3" fill="#FBBF24"/>
+        <circle cx="194" cy="62" r="3.5" fill="#FBBF24"/>
+        <circle cx="120" cy="24" r="2.8" fill="#FFF8FA"/>
+      </svg>
+    </button>
+
+    <div class="legend">
+      <span>🤍 Lylys</span>
+      <span>🌷 Tulips</span>
+      <span>🌹 Jouri</span>
+    </div>
+
+    <div class="pop-box" id="pop-box">
+      Happy Bday 🎂 hbibiiii
+    </div>
+
+    <button class="again-btn" onclick="openWish()">Pop Again ✨</button>
+  </div>
+
+  <script>
+    const popBox = document.getElementById("pop-box");
+    const bouquetBtn = document.getElementById("bouquet-btn");
+    const icons = ["🤍", "🌷", "🌹", "🌸", "✨"];
+
+    function showerPetals() {
+      for (let i = 0; i < 18; i++) {
+        const p = document.createElement("div");
+        p.className = "petal";
+        p.textContent = icons[i % icons.length];
+        p.style.left = Math.random() * 100 + "vw";
+        p.style.animationDuration = (2.2 + Math.random() * 1.8) + "s";
+        p.style.animationDelay = (Math.random() * 0.35) + "s";
+        document.body.appendChild(p);
+        setTimeout(() => p.remove(), 4400);
+      }
+    }
+
+    function openWish() {
+      bouquetBtn.classList.remove("burst");
+      void bouquetBtn.offsetWidth;
+      bouquetBtn.classList.add("burst");
+
+      popBox.classList.remove("show");
+      void popBox.offsetWidth;
+      popBox.textContent = "Happy Bday 🎂 hbibiiii";
+      popBox.classList.add("show");
+
+      showerPetals();
+    }
+  </script>
+</body>
+</html>
