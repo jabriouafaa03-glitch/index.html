@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Happy Bday 🎂 hbibiiii</title>
+  <title>Happy Birthday a Fathallah lhbib dyali 💋❣️❣️</title>
   <style>
     :root {
       --indigo: #1E1B4B;
@@ -19,256 +19,412 @@
       min-height: 100vh;
       background: radial-gradient(circle at top, #37306B 0%, var(--indigo) 74%);
       color: #FFF8FA;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-      overflow: hidden;
+      padding: 20px 14px 48px;
+      overflow-x: hidden;
     }
-    .card {
+    .wrap {
       position: relative;
       z-index: 2;
-      width: 100%;
-      max-width: 440px;
-      background: rgba(255, 241, 245, 0.12);
-      backdrop-filter: blur(12px);
-      border: 1px solid rgba(251, 191, 36, 0.72);
-      border-radius: 26px;
-      padding: 26px 22px;
+      max-width: 640px;
+      margin: 0 auto;
       text-align: center;
-      box-shadow: 0 20px 45px rgba(10, 8, 28, 0.45);
     }
-    .tag {
-      color: var(--gold);
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+      font-family: sans-serif;
+      font-size: 13px;
+    }
+    .pill {
+      background: rgba(255, 241, 245, 0.14);
+      border: 1px solid rgba(251, 191, 36, 0.55);
+      color: #FFF8FA;
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-weight: bold;
+    }
+    .sound-btn {
+      background: rgba(251, 191, 36, 0.2);
+      border: 1px solid var(--gold);
+      color: #FDE047;
+      padding: 7px 13px;
+      border-radius: 999px;
       font-family: sans-serif;
       font-size: 12px;
-      letter-spacing: 1.4px;
-      text-transform: uppercase;
+      font-weight: bold;
+      cursor: pointer;
     }
     h1 {
-      margin-top: 6px;
       font-size: 26px;
-      color: #FFF8FA;
+      margin-top: 4px;
     }
-    .hint {
-      margin-top: 6px;
+    .sub {
       font-family: sans-serif;
       font-size: 13px;
       color: #FFE4E6;
       opacity: 0.92;
+      margin-top: 6px;
     }
-    .bouquet-btn {
-      margin: 18px auto 6px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+    .chase-field {
+      position: relative;
+      height: 310px;
+      margin-top: 18px;
+      border-radius: 24px;
+      background: linear-gradient(180deg, rgba(46, 38, 86, 0.85) 0%, rgba(91, 35, 74, 0.75) 100%);
+      border: 1px solid rgba(251, 191, 36, 0.65);
+      box-shadow: 0 18px 42px rgba(10, 8, 28, 0.45);
+      overflow: hidden;
+    }
+    .chasing-flower {
+      position: absolute;
+      width: 68px;
+      height: 68px;
       background: transparent;
       border: none;
       cursor: pointer;
-      padding: 8px;
-      border-radius: 24px;
-      transition: transform 0.2s ease, filter 0.2s ease;
-      animation: gentleBreathe 3s ease-in-out infinite;
-    }
-    .bouquet-btn:hover {
-      transform: scale(1.05);
-      filter: drop-shadow(0 0 18px rgba(244, 114, 182, 0.55));
-    }
-    .bouquet-btn.burst {
-      animation: bouquetPop 0.45s cubic-bezier(0.22, 1.4, 0.36, 1);
-    }
-    @keyframes gentleBreathe {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-6px); }
-    }
-    @keyframes bouquetPop {
-      0% { transform: scale(0.92); }
-      55% { transform: scale(1.09); }
-      100% { transform: scale(1); }
-    }
-    .legend {
       display: flex;
+      align-items: center;
       justify-content: center;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-top: 6px;
-      font-family: sans-serif;
-      font-size: 12px;
-      color: #FDE047;
+      transition: left 0.22s cubic-bezier(0.22, 1.3, 0.36, 1), top 0.22s cubic-bezier(0.22, 1.3, 0.36, 1), transform 0.18s ease;
+      filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.35));
     }
-    .pop-box {
+    .chasing-flower:hover {
+      transform: scale(1.12);
+    }
+    .pop-toast {
       display: none;
       margin-top: 16px;
-      padding: 16px 18px;
+      padding: 15px 18px;
       border-radius: 18px;
       background: linear-gradient(135deg, var(--rose) 0%, var(--pink) 100%);
       color: #FFF8FA;
       font-family: sans-serif;
       font-weight: bold;
-      font-size: 19px;
-      box-shadow: 0 12px 28px rgba(225, 29, 72, 0.45);
-      border: 1px solid rgba(251, 191, 36, 0.75);
+      font-size: 17px;
+      border: 1px solid rgba(251, 191, 36, 0.8);
+      box-shadow: 0 12px 26px rgba(225, 29, 72, 0.42);
     }
-    .pop-box.show {
+    .pop-toast.show {
       display: block;
-      animation: popIn 0.42s cubic-bezier(0.22, 1.35, 0.36, 1) forwards;
+      animation: popIn 0.38s cubic-bezier(0.22, 1.35, 0.36, 1) forwards;
     }
     @keyframes popIn {
-      0% { opacity: 0; transform: scale(0.55) translateY(16px); }
+      0% { opacity: 0; transform: scale(0.6) translateY(14px); }
       100% { opacity: 1; transform: scale(1) translateY(0); }
     }
-    .petal {
-      position: fixed;
-      top: -32px;
-      pointer-events: none;
-      z-index: 1;
+
+    .bouquet-stage {
+      margin-top: 20px;
+      background: rgba(255, 241, 245, 0.11);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(251, 191, 36, 0.55);
+      border-radius: 24px;
+      padding: 20px;
+    }
+    .bouquet-title {
+      font-family: sans-serif;
+      font-size: 13px;
+      color: var(--gold);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .collected-slots {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      min-height: 64px;
+      margin: 10px 0 14px;
+    }
+    .slot {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      border: 1px dashed rgba(251, 191, 36, 0.55);
+      background: rgba(30, 27, 75, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0.45;
+      transition: all 0.25s ease;
+    }
+    .slot.filled {
+      opacity: 1;
+      border-style: solid;
+      border-color: var(--gold);
+      background: rgba(255, 241, 245, 0.16);
+      transform: scale(1.05);
+      animation: popIn 0.32s ease;
+    }
+
+    .final-bouquet-card {
+      display: none;
+      margin-top: 16px;
+      padding: 20px;
+      border-radius: 20px;
+      background: linear-gradient(145deg, rgba(46, 38, 86, 0.95) 0%, rgba(124, 45, 85, 0.92) 100%);
+      border: 2px solid var(--gold);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
+    }
+    .final-bouquet-card.show {
+      display: block;
+      animation: popIn 0.45s cubic-bezier(0.22, 1.35, 0.36, 1) forwards;
+    }
+    .final-msg {
+      margin-top: 12px;
       font-size: 22px;
-      animation: fall linear forwards;
+      font-weight: bold;
+      color: #FFF8FA;
     }
-    @keyframes fall {
-      to {
-        transform: translateY(112vh) rotate(340deg);
-        opacity: 0.15;
-      }
-    }
-    .again-btn {
+    .replay-btn {
       margin-top: 14px;
       background: var(--gold);
       color: var(--indigo);
       border: none;
       border-radius: 12px;
-      padding: 9px 16px;
+      padding: 9px 18px;
       font-family: sans-serif;
       font-weight: bold;
       cursor: pointer;
     }
+    .spark {
+      position: fixed;
+      top: -28px;
+      pointer-events: none;
+      z-index: 1;
+      font-size: 20px;
+      animation: fall linear forwards;
+    }
+    @keyframes fall {
+      to {
+        transform: translateY(110vh) rotate(320deg);
+        opacity: 0.15;
+      }
+    }
   </style>
 </head>
 <body>
-  <div class="card">
-    <div class="tag">Special Bouquet</div>
-    <h1>Touch Your Flowers</h1>
-    <p class="hint">Tap the bouquet of lilies, tulips &amp; jouri to pop your birthday surprise</p>
-
-    <button class="bouquet-btn" id="bouquet-btn" onclick="openWish()" aria-label="Tap bouquet">
-      <!-- Custom Bouquet SVG: Lilies (Lylys), Tulips & Jouri -->
-      <svg width="240" height="255" viewBox="0 0 240 255" xmlns="http://www.w3.org/2000/svg">
-        <!-- Ribbon & Bouquet Wrap -->
-        <polygon points="88,148 152,148 134,234 106,234" fill="#FFF1F5" opacity="0.92"/>
-        <polygon points="88,148 152,148 120,186" fill="#F472B6" opacity="0.35"/>
-        <path d="M98,162 Q120,174 142,162" fill="none" stroke="#FBBF24" stroke-width="5" stroke-linecap="round"/>
-        <circle cx="120" cy="166" r="6" fill="#E11D48"/>
-        <path d="M120,166 L104,180 M120,166 L136,180" stroke="#E11D48" stroke-width="3.5" stroke-linecap="round"/>
-
-        <!-- Green Leaves & Stems -->
-        <path d="M120,152 L82,95 M120,152 L158,95 M120,152 L120,78 M120,152 L66,124 M120,152 L174,124" stroke="#34D399" stroke-width="4" stroke-linecap="round"/>
-        <ellipse cx="72" cy="134" rx="18" ry="8" transform="rotate(-28 72 134)" fill="#22C55E"/>
-        <ellipse cx="168" cy="134" rx="18" ry="8" transform="rotate(28 168 134)" fill="#22C55E"/>
-        <ellipse cx="94" cy="126" rx="16" ry="7" transform="rotate(-15 94 126)" fill="#4ADE80"/>
-        <ellipse cx="146" cy="126" rx="16" ry="7" transform="rotate(15 146 126)" fill="#4ADE80"/>
-
-        <!-- Lily (Lylys) — Left & Center-Top -->
-        <g transform="translate(76, 84)">
-          <ellipse cx="0" cy="-18" rx="8" ry="18" fill="#FFF8FA" stroke="#F472B6" stroke-width="1.5"/>
-          <ellipse cx="17" cy="-6" rx="8" ry="18" transform="rotate(68 0 0)" fill="#FFF8FA" stroke="#F472B6" stroke-width="1.5"/>
-          <ellipse cx="11" cy="16" rx="8" ry="18" transform="rotate(142 0 0)" fill="#FFF8FA" stroke="#F472B6" stroke-width="1.5"/>
-          <ellipse cx="-11" cy="16" rx="8" ry="18" transform="rotate(-142 0 0)" fill="#FFF8FA" stroke="#F472B6" stroke-width="1.5"/>
-          <ellipse cx="-17" cy="-6" rx="8" ry="18" transform="rotate(-68 0 0)" fill="#FFF8FA" stroke="#F472B6" stroke-width="1.5"/>
-          <circle cx="0" cy="0" r="5" fill="#FBBF24"/>
-          <circle cx="0" cy="-8" r="1.8" fill="#E11D48"/>
-          <circle cx="8" cy="-2" r="1.8" fill="#E11D48"/>
-          <circle cx="-8" cy="-2" r="1.8" fill="#E11D48"/>
-        </g>
-
-        <!-- Second Lily (Lylys) — Upper Right -->
-        <g transform="translate(158, 78) scale(0.88)">
-          <ellipse cx="0" cy="-18" rx="8" ry="18" fill="#FFF1F5" stroke="#F472B6" stroke-width="1.5"/>
-          <ellipse cx="17" cy="-6" rx="8" ry="18" transform="rotate(68 0 0)" fill="#FFF1F5" stroke="#F472B6" stroke-width="1.5"/>
-          <ellipse cx="11" cy="16" rx="8" ry="18" transform="rotate(142 0 0)" fill="#FFF1F5" stroke="#F472B6" stroke-width="1.5"/>
-          <ellipse cx="-11" cy="16" rx="8" ry="18" transform="rotate(-142 0 0)" fill="#FFF1F5" stroke="#F472B6" stroke-width="1.5"/>
-          <ellipse cx="-17" cy="-6" rx="8" ry="18" transform="rotate(-68 0 0)" fill="#FFF1F5" stroke="#F472B6" stroke-width="1.5"/>
-          <circle cx="0" cy="0" r="5" fill="#FBBF24"/>
-        </g>
-
-        <!-- Tulips — Pink & Gold/Coral -->
-        <g transform="translate(120, 56)">
-          <path d="M-14,-10 Q-16,12 0,14 Q16,12 14,-10 L7,-2 L0,-13 L-7,-2 Z" fill="#F472B6"/>
-        </g>
-        <g transform="translate(56, 114) rotate(-18)">
-          <path d="M-12,-8 Q-14,10 0,12 Q14,10 12,-8 L6,-2 L0,-11 L-6,-2 Z" fill="#FB7185"/>
-        </g>
-        <g transform="translate(182, 110) rotate(18)">
-          <path d="M-12,-8 Q-14,10 0,12 Q14,10 12,-8 L6,-2 L0,-11 L-6,-2 Z" fill="#FBBF24"/>
-        </g>
-
-        <!-- Jouri Roses — Deep Rose & Blush Layers -->
-        <g transform="translate(118, 108)">
-          <circle cx="0" cy="0" r="20" fill="#E11D48"/>
-          <circle cx="-5" cy="-3" r="14" fill="#F43F5E"/>
-          <path d="M-12,2 Q0,14 12,2 Q6,-10 -6,-8" fill="none" stroke="#FFE4E6" stroke-width="2.2" stroke-linecap="round"/>
-          <path d="M-7,1 Q0,8 7,1" fill="none" stroke="#FBBF24" stroke-width="2" stroke-linecap="round"/>
-        </g>
-        <g transform="translate(152, 120) scale(0.84)">
-          <circle cx="0" cy="0" r="19" fill="#BE123C"/>
-          <circle cx="-4" cy="-2" r="13" fill="#E11D48"/>
-          <path d="M-10,2 Q0,12 10,2" fill="none" stroke="#FFF1F5" stroke-width="2" stroke-linecap="round"/>
-        </g>
-        <g transform="translate(88, 124) scale(0.8)">
-          <circle cx="0" cy="0" r="18" fill="#E11D48"/>
-          <circle cx="-3" cy="-2" r="12" fill="#FB7185"/>
-          <path d="M-9,2 Q0,11 9,2" fill="none" stroke="#FFF1F5" stroke-width="2" stroke-linecap="round"/>
-        </g>
-
-        <!-- Tiny Sparkles -->
-        <circle cx="44" cy="64" r="3" fill="#FBBF24"/>
-        <circle cx="194" cy="62" r="3.5" fill="#FBBF24"/>
-        <circle cx="120" cy="24" r="2.8" fill="#FFF8FA"/>
-      </svg>
-    </button>
-
-    <div class="legend">
-      <span>🤍 Lylys</span>
-      <span>🌷 Tulips</span>
-      <span>🌹 Jouri</span>
+  <div class="wrap">
+    <div class="top-bar">
+      <div class="pill" id="counter">Bouquet: 0 / 6</div>
+      <button class="sound-btn" id="sound-btn" onclick="toggleSound()">🔊 Sound: ON</button>
     </div>
 
-    <div class="pop-box" id="pop-box">
-      Happy Bday 🎂 hbibiiii
-    </div>
+    <h1>Chase the Flowers</h1>
+    <p class="sub">Try to catch every flower before it slips away and build your birthday bouquet</p>
 
-    <button class="again-btn" onclick="openWish()">Pop Again ✨</button>
+    <div class="chase-field" id="field"></div>
+
+    <div class="pop-toast" id="toast">Happy Bday 🎂 hbibiiii</div>
+
+    <div class="bouquet-stage">
+      <div class="bouquet-title">Your Growing Bouquet</div>
+      <div class="collected-slots" id="slots"></div>
+
+      <div class="final-bouquet-card" id="final-card">
+        <svg width="170" height="175" viewBox="0 0 240 255" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="88,148 152,148 134,234 106,234" fill="#FFF1F5" opacity="0.95"/>
+          <polygon points="88,148 152,148 120,186" fill="#F472B6" opacity="0.4"/>
+          <path d="M98,162 Q120,174 142,162" fill="none" stroke="#FBBF24" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="120" cy="166" r="6" fill="#E11D48"/>
+          <path d="M120,152 L82,95 M120,152 L158,95 M120,152 L120,78 M120,152 L66,124 M120,152 L174,124" stroke="#34D399" stroke-width="4" stroke-linecap="round"/>
+          <ellipse cx="72" cy="134" rx="18" ry="8" transform="rotate(-28 72 134)" fill="#22C55E"/>
+          <ellipse cx="168" cy="134" rx="18" ry="8" transform="rotate(28 168 134)" fill="#22C55E"/>
+
+          <g transform="translate(76, 84)">
+            <ellipse cx="0" cy="-18" rx="8" ry="18" fill="#FFF8FA" stroke="#F472B6" stroke-width="1.5"/>
+            <ellipse cx="17" cy="-6" rx="8" ry="18" transform="rotate(68 0 0)" fill="#FFF8FA" stroke="#F472B6" stroke-width="1.5"/>
+            <ellipse cx="11" cy="16" rx="8" ry="18" transform="rotate(142 0 0)" fill="#FFF8FA" stroke="#F472B6" stroke-width="1.5"/>
+            <ellipse cx="-11" cy="16" rx="8" ry="18" transform="rotate(-142 0 0)" fill="#FFF8FA" stroke="#F472B6" stroke-width="1.5"/>
+            <ellipse cx="-17" cy="-6" rx="8" ry="18" transform="rotate(-68 0 0)" fill="#FFF8FA" stroke="#F472B6" stroke-width="1.5"/>
+            <circle cx="0" cy="0" r="5" fill="#FBBF24"/>
+          </g>
+          <g transform="translate(158, 78) scale(0.88)">
+            <ellipse cx="0" cy="-18" rx="8" ry="18" fill="#FFF1F5" stroke="#F472B6" stroke-width="1.5"/>
+            <ellipse cx="17" cy="-6" rx="8" ry="18" transform="rotate(68 0 0)" fill="#FFF1F5" stroke="#F472B6" stroke-width="1.5"/>
+            <ellipse cx="11" cy="16" rx="8" ry="18" transform="rotate(142 0 0)" fill="#FFF1F5" stroke="#F472B6" stroke-width="1.5"/>
+            <ellipse cx="-11" cy="16" rx="8" ry="18" transform="rotate(-142 0 0)" fill="#FFF1F5" stroke="#F472B6" stroke-width="1.5"/>
+            <ellipse cx="-17" cy="-6" rx="8" ry="18" transform="rotate(-68 0 0)" fill="#FFF1F5" stroke="#F472B6" stroke-width="1.5"/>
+            <circle cx="0" cy="0" r="5" fill="#FBBF24"/>
+          </g>
+          <g transform="translate(120, 56)">
+            <path d="M-14,-10 Q-16,12 0,14 Q16,12 14,-10 L7,-2 L0,-13 L-7,-2 Z" fill="#F472B6"/>
+          </g>
+          <g transform="translate(62, 116) rotate(-18)">
+            <path d="M-12,-8 Q-14,10 0,12 Q14,10 12,-8 L6,-2 L0,-11 L-6,-2 Z" fill="#FBBF24"/>
+          </g>
+          <g transform="translate(118, 108)">
+            <circle cx="0" cy="0" r="20" fill="#E11D48"/>
+            <circle cx="-5" cy="-3" r="14" fill="#F43F5E"/>
+            <path d="M-12,2 Q0,14 12,2" fill="none" stroke="#FFE4E6" stroke-width="2.2" stroke-linecap="round"/>
+          </g>
+          <g transform="translate(154, 120) scale(0.84)">
+            <circle cx="0" cy="0" r="19" fill="#BE123C"/>
+            <circle cx="-4" cy="-2" r="13" fill="#E11D48"/>
+          </g>
+        </svg>
+
+        <div class="final-msg">Happy birthday a Fathallah lhbib dyali 💋❣️❣️</div>
+        <button class="replay-btn" onclick="initGame()">Play Again ✨</button>
+      </div>
+    </div>
   </div>
 
   <script>
-    const popBox = document.getElementById("pop-box");
-    const bouquetBtn = document.getElementById("bouquet-btn");
-    const icons = ["🤍", "🌷", "🌹", "🌸", "✨"];
+    const TOTAL = 6;
+    let soundOn = true;
+    let caughtList = [];
+    let audioCtx = null;
 
-    function showerPetals() {
-      for (let i = 0; i < 18; i++) {
-        const p = document.createElement("div");
-        p.className = "petal";
-        p.textContent = icons[i % icons.length];
-        p.style.left = Math.random() * 100 + "vw";
-        p.style.animationDuration = (2.2 + Math.random() * 1.8) + "s";
-        p.style.animationDelay = (Math.random() * 0.35) + "s";
-        document.body.appendChild(p);
-        setTimeout(() => p.remove(), 4400);
+    const popMessages = [
+      "Happy Bday 🎂 hbibiiii",
+      "You caught one! Keep chasing 💫",
+      "Happy birthday a Fathallah lhbib dyali 💋❣️❣️",
+      "Almost there — your bouquet is blooming ✨",
+      "One more flower to complete it 🌹",
+      "Happy birthday a Fathallah lhbib dyali 💋❣️❣️"
+    ];
+
+    const flowerSvgs = [
+      `<svg width="46" height="46" viewBox="0 0 60 60"><ellipse cx="30" cy="14" rx="7" ry="13" fill="#FFF8FA" stroke="#F472B6" stroke-width="1.5"/><ellipse cx="45" cy="25" rx="7" ry="13" transform="rotate(72 30 30)" fill="#FFF8FA" stroke="#F472B6" stroke-width="1.5"/><ellipse cx="40" cy="44" rx="7" ry="13" transform="rotate(144 30 30)" fill="#FFF8FA" stroke="#F472B6" stroke-width="1.5"/><ellipse cx="20" cy="44" rx="7" ry="13" transform="rotate(-144 30 30)" fill="#FFF8FA" stroke="#F472B6" stroke-width="1.5"/><ellipse cx="15" cy="25" rx="7" ry="13" transform="rotate(-72 30 30)" fill="#FFF8FA" stroke="#F472B6" stroke-width="1.5"/><circle cx="30" cy="30" r="5" fill="#FBBF24"/></svg>`,
+      `<svg width="44" height="44" viewBox="0 0 60 60"><path d="M16,20 Q14,44 30,46 Q46,44 44,20 L36,28 L30,16 L24,28 Z" fill="#F472B6"/><path d="M30,46 L30,56" stroke="#34D399" stroke-width="3.5" stroke-linecap="round"/></svg>`,
+      `<svg width="44" height="44" viewBox="0 0 60 60"><circle cx="30" cy="30" r="18" fill="#E11D48"/><circle cx="25" cy="27" r="12" fill="#F43F5E"/><path d="M20,32 Q30,42 40,32" fill="none" stroke="#FFE4E6" stroke-width="2.2" stroke-linecap="round"/></svg>`,
+      `<svg width="44" height="44" viewBox="0 0 60 60"><path d="M17,22 Q15,43 30,45 Q45,43 43,22 L36,29 L30,18 L24,29 Z" fill="#FBBF24"/><path d="M30,45 L30,56" stroke="#34D399" stroke-width="3.5" stroke-linecap="round"/></svg>`,
+      `<svg width="44" height="44" viewBox="0 0 60 60"><circle cx="30" cy="30" r="17" fill="#BE123C"/><circle cx="26" cy="28" r="11" fill="#FB7185"/><circle cx="30" cy="30" r="4" fill="#FBBF24"/></svg>`,
+      `<svg width="46" height="46" viewBox="0 0 60 60"><ellipse cx="30" cy="14" rx="7" ry="13" fill="#FFF1F5" stroke="#FBBF24" stroke-width="1.5"/><ellipse cx="45" cy="25" rx="7" ry="13" transform="rotate(72 30 30)" fill="#FFF1F5" stroke="#FBBF24" stroke-width="1.5"/><ellipse cx="40" cy="44" rx="7" ry="13" transform="rotate(144 30 30)" fill="#FFF1F5" stroke="#FBBF24" stroke-width="1.5"/><ellipse cx="20" cy="44" rx="7" ry="13" transform="rotate(-144 30 30)" fill="#FFF1F5" stroke="#FBBF24" stroke-width="1.5"/><ellipse cx="15" cy="25" rx="7" ry="13" transform="rotate(-72 30 30)" fill="#FFF1F5" stroke="#FBBF24" stroke-width="1.5"/><circle cx="30" cy="30" r="5" fill="#E11D48"/></svg>`
+    ];
+
+    function toggleSound() {
+      soundOn = !soundOn;
+      document.getElementById("sound-btn").textContent = soundOn ? "🔊 Sound: ON" : "🔇 Sound: OFF";
+    }
+
+    function playBirthdayTune(finalFanfare = false) {
+      if (!soundOn) return;
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+
+        // Happy Birthday melody notes (G4, G4, A4, G4, C5, B4...)
+        const notes = finalFanfare
+          ? [392.0, 392.0, 440.0, 392.0, 523.25, 493.88, 392.0, 392.0, 440.0, 392.0, 587.33, 523.25]
+          : [392.0, 392.0, 440.0, 392.0, 523.25];
+
+        const now = audioCtx.currentTime;
+        notes.forEach((freq, idx) => {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = "triangle";
+          osc.frequency.setValueAtTime(freq, now + idx * 0.16);
+          gain.gain.setValueAtTime(0.001, now + idx * 0.16);
+          gain.gain.exponentialRampToValueAtTime(0.12, now + idx * 0.16 + 0.03);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + idx * 0.16 + 0.15);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(now + idx * 0.16);
+          osc.stop(now + idx * 0.16 + 0.16);
+        });
+      } catch (_) {}
+    }
+
+    function dropSparks() {
+      const emojis = ["❣️", "💋", "🎂", "✨"];
+      for (let i = 0; i < 14; i++) {
+        const s = document.createElement("div");
+        s.className = "spark";
+        s.textContent = emojis[i % emojis.length];
+        s.style.left = Math.random() * 100 + "vw";
+        s.style.animationDuration = (2.1 + Math.random() * 1.7) + "s";
+        document.body.appendChild(s);
+        setTimeout(() => s.remove(), 4000);
       }
     }
 
-    function openWish() {
-      bouquetBtn.classList.remove("burst");
-      void bouquetBtn.offsetWidth;
-      bouquetBtn.classList.add("burst");
-
-      popBox.classList.remove("show");
-      void popBox.offsetWidth;
-      popBox.textContent = "Happy Bday 🎂 hbibiiii";
-      popBox.classList.add("show");
-
-      showerPetals();
+    function runAway(btn, field) {
+      if (btn.dataset.caught === "true") return;
+      const maxX = Math.max(12, field.clientWidth - 78);
+      const maxY = Math.max(12, field.clientHeight - 78);
+      btn.style.left = Math.floor(Math.random() * maxX) + "px";
+      btn.style.top = Math.floor(Math.random() * maxY) + "px";
     }
+
+    function catchFlower(idx, btn) {
+      if (btn.dataset.caught === "true") return;
+      btn.dataset.caught = "true";
+      btn.style.opacity = "0";
+      btn.style.pointerEvents = "none";
+
+      caughtList.push(idx);
+      const step = caughtList.length;
+
+      document.getElementById("counter").textContent = `Bouquet: ${step} / ${TOTAL}`;
+      renderSlots();
+
+      const toast = document.getElementById("toast");
+      toast.classList.remove("show");
+      void toast.offsetWidth;
+      toast.textContent = popMessages[(step - 1) % popMessages.length];
+      toast.classList.add("show");
+
+      const isFinal = step === TOTAL;
+      playBirthdayTune(isFinal);
+      dropSparks();
+
+      if (isFinal) {
+        document.getElementById("final-card").classList.add("show");
+      }
+    }
+
+    function renderSlots() {
+      const slots = document.getElementById("slots");
+      slots.innerHTML = "";
+      for (let i = 0; i < TOTAL; i++) {
+        const div = document.createElement("div");
+        const hasIt = i < caughtList.length;
+        div.className = "slot" + (hasIt ? " filled" : "");
+        if (hasIt) {
+          div.innerHTML = flowerSvgs[caughtList[i] % flowerSvgs.length];
+        }
+        slots.appendChild(div);
+      }
+    }
+
+    function initGame() {
+      caughtList = [];
+      document.getElementById("counter").textContent = `Bouquet: 0 / ${TOTAL}`;
+      document.getElementById("toast").classList.remove("show");
+      document.getElementById("final-card").classList.remove("show");
+      renderSlots();
+
+      const field = document.getElementById("field");
+      field.innerHTML = "";
+
+      for (let i = 0; i < TOTAL; i++) {
+        const btn = document.createElement("button");
+        btn.className = "chasing-flower";
+        btn.innerHTML = flowerSvgs[i % flowerSvgs.length];
+        btn.style.left = (10 + ((i * 29) % 72)) + "%";
+        btn.style.top = (12 + ((i * 23) % 62)) + "%";
+
+        // Dodges when approached or poked on mobile/desktop
+        btn.addEventListener("pointerenter", () => {
+          if (Math.random() < 0.78) runAway(btn, field);
+        });
+        btn.addEventListener("touchstart", () => {
+          if (Math.random() < 0.55) runAway(btn, field);
+        }, { passive: true });
+        btn.onclick = () => catchFlower(i, btn);
+
+        field.appendChild(btn);
+      }
+    }
+
+    initGame();
   </script>
 </body>
 </html>
